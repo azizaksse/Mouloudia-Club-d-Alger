@@ -1,0 +1,38 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5EF2B1" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#0F9D68" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#0A5C3D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#03130C" stop-opacity="0.95"/>
+    </radialGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A6E"/>
+      <stop offset="50%" stop-color="#FCD77F"/>
+      <stop offset="100%" stop-color="#5EF2B1"/>
+    </linearGradient>
+    <linearGradient id="stripe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A6E"/>
+      <stop offset="100%" stop-color="#0F9D68"/>
+    </linearGradient>
+    <filter id="softShadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#041A11" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <circle cx="210" cy="210" r="190" fill="url(#glow)" filter="url(#softShadow)"/>
+  <g filter="url(#softShadow)">
+    <path d="M210 92C175 92 142 102 120 122V238C120 287 164 328 210 328C256 328 300 287 300 238V122C278 102 245 92 210 92Z" fill="#041A11" stroke="url(#shield)" stroke-width="6"/>
+    <path d="M148 154H272V182H148V154Z" fill="url(#stripe)" opacity="0.8"/>
+    <path d="M148 196H272V224H148V196Z" fill="url(#stripe)" opacity="0.6"/>
+    <path d="M148 238H272V266H148V238Z" fill="url(#stripe)" opacity="0.45"/>
+    <path d="M148 136C148 124 158 114 170 114H250C262 114 272 124 272 136V142H148V136Z" fill="url(#stripe)" opacity="0.9"/>
+  </g>
+  <g transform="translate(105 160)">
+    <text x="105" y="54" text-anchor="middle" font-family="'Cairo', sans-serif" font-weight="800" font-size="54" fill="#F6F5F1">مولودية</text>
+    <text x="105" y="108" text-anchor="middle" font-family="'Cairo', sans-serif" font-weight="700" font-size="42" fill="#5EF2B1">ALGÉR</text>
+    <text x="105" y="138" text-anchor="middle" font-family="'Cairo', sans-serif" font-weight="500" font-size="24" fill="#FF5A6E">1921</text>
+  </g>
+  <circle cx="210" cy="210" r="190" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="210" cy="210" r="160" stroke="rgba(255,255,255,0.12)" stroke-dasharray="12 16" stroke-width="1.5"/>
+  <circle cx="210" cy="210" r="135" stroke="rgba(255,255,255,0.08)" stroke-dasharray="6 14" stroke-width="1.2"/>
+</svg>

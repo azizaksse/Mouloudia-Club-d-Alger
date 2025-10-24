@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## News API Configuration
+
+To enable MCA-specific news with images, create a `.env.local` file based on `.env.local.example` and add your [newsdata.io](https://newsdata.io) API key:
+
+```bash
+cp .env.local.example .env.local
+```
+
+Update the `NEWSDATA_API_KEY` value with the key provided by Newsdata. The key is read only on the server; it is never exposed to the browser. When no key is provided, the site falls back to curated RSS feeds without images.
+
 ## Getting Started
 
 First, run the development server:
